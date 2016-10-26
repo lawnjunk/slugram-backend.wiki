@@ -2,11 +2,11 @@
 > user signup and login
 
 ## Navigation
-* [signup](#Signup) a new user
+* [Signup](#signup) a new user
 
-<div id="#signup"></div>
-## Signup
+## <a name="signup"> </a> Signup a new user
 To create a user make a **POST** request to `/api/signup`
+
 #### required headers
  * `Accept`: `application/json`
  * `Content-Type`: `application/json`
