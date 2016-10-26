@@ -49,4 +49,3 @@ var headers = {
 #### required headers
  * `Authorization` : `Basic YWRhbG92ZTpkaXNjb190ZWNrMTAw`
  * `Accept`: `application/json`
- * `Content-Type`: `application/json`
