@@ -6,6 +6,7 @@
 * [Login](#login) an existing
 
 ## <a name="signup"> </a> Signup a new user
+### `/api/signup`
 To create a user make a **POST** request to `/api/signup`
 
 #### required headers
@@ -40,3 +41,11 @@ var headers = {
   Authorization: "Basic " + base64
 };
 ```
+
+### `/api/login`
+To signup a user create a **GET** request to `/api/login`
+
+#### required headers
+ * `Authorization` : `Basic YWRhbG92ZTpkaXNjb190ZWNrMTAw`
+ * `Accept`: `application/json`
+ * `Content-Type`: `application/json`
