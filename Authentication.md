@@ -27,7 +27,7 @@ To create a user make a **POST** request to `/api/signup`
 
 ## <a name="login"> </a> Login an existing new user
 The slugram backend uses [Basic Authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). 
-Basic authentication requires that the client sends the header **Authorization** with the value of "Basic " and a _Base64_ encoded a string of a _username_ and _password_ separated by a colon.    
+Basic authentication requires that the client sends the header "Authorization" with the value of "Basic " and a _Base64_ encoded a string of a _username_ and _password_ separated by a colon.    
 
 Here is an example of creating a basic authentication header in javascript.
 ``` Javascript 
