@@ -1,7 +1,6 @@
-# Authentication
 > user signup and login
 
-## Navigation
+# Navigation
 * [Signup](#signup) a new user
 * [Login](#login) an existing
 
