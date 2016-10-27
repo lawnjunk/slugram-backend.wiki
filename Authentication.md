@@ -1,8 +1,8 @@
 > user signup and login
 
 # Navigation
-* [Signup](#signup) a new user
-* [Login](#login) an existing
+* [Signup a new user](#signup)
+* [Login an existing](#login)
 
 ## <a name="signup"> </a> Signup a new user
 ### `/api/signup`
