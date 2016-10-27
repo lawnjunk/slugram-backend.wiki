@@ -23,3 +23,19 @@ Every route in the slugram api that returns an array
 
 
 ### Pagination for items in resources
+Pagination can also be configured for objects with arrays of items. For example, each Gallery object contains an array of pictures. Configuring the item page queries will dictate the number of pictures returned in each gallery.  
+
+* `?itempage=<number>` 
+ * set the itempage to return a particular page of objects
+ * default: 1
+ * must be greater that 1
+
+* `?itemcount=<number>` 
+ * set the itemcount to return a particular number of objects
+ * default: 50
+ * must be greater that 0
+
+* `?itemoffset=<nummber>`
+ * set the itemoffset to skip a particular number of objects
+ * default: 0
+ * must be greater that 0
