@@ -1,7 +1,7 @@
 # Navigation
 * [Pagination](#pagination)
 * [Pagination for Resources](#resource-pagination)
-* [Pagination for Items](#item-pagination)
+* [Pagination for Items in Resources](#item-pagination)
 * [Fuzzy Search](#fuzzy-search)
 
 # <a name="pagination"> </a> Pagination
