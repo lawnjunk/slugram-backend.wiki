@@ -1,4 +1,4 @@
-# Querys
+# Queries
 
 # Pagination
 [Pagination](https://en.wikipedia.org/wiki/Pagination) is the a process of dividing a document in to multiple parts. In the slugram api each route that returns an array, will by default send the most recent 50 objects created for that particular resource. Each route that returns an array can be configured to return a particular page index of objects. Page one will return an array of the most recent 50 objects, where Page two will return the following 50 objects, and this will be so for any page number. Routes that return arrays can also be configured to return an array with a different number of objects by changing the page size. Changing the page size to 100 will make it so that 100 objects are returned. Routes that return arrays can also be configured to skip a number of objects by using an offset. If the offset is set to 25 then the 50 objects following the first 25 will be returned. 
