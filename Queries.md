@@ -39,3 +39,8 @@ Pagination can also be configured for objects with arrays of items. For example,
  * set the itemoffset to skip a particular number of objects
  * default: 0
  * must be greater that 0
+
+# Fuzzy Search
+Some Routes that return arrays in the slugram api can be configured to query the data base for only resources where particular property can match a fuzzy search term. For example you could search for photos within a gallery whos name match the fuzzy search term trip. This would return all items that match the Expression `/.*t.*r.*i.*p.*/`, meaning that it will match any string that has the letters "trip" in order. The routes that contain this functionality will be documented on a per route bases. 
+
+* ?property=<fuzzy search term>
