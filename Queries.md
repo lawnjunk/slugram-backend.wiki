@@ -1,13 +1,13 @@
 # Navigation
 * [Pagination](#pagination)
-* [Pagination for Resources](#resource-pageination)
-* [Pagination for Items](#item-pageination)
+* [Pagination for Resources](#resource-pagination)
+* [Pagination for Items](#item-pagination)
 * [Fuzzy Search](#fuzzy-search)
 
-# <a name="pageination"> </a> Pagination
+# <a name="pagination"> </a> Pagination
 [Pagination](https://en.wikipedia.org/wiki/Pagination) is the a process of dividing a document in to multiple parts. In the slugram api each route that returns an array, will by default send the most recent 50 objects created for that particular resource. Each route that returns an array can be configured to return a particular page index of objects. Page one will return an array of the most recent 50 objects, where Page two will return the following 50 objects, and this will be so for any page number. Routes that return arrays can also be configured to return an array with a different number of objects by changing the page size. Changing the page size to 100 will make it so that 100 objects are returned. Routes that return arrays can also be configured to skip a number of objects by using an offset. If the offset is set to 25 then the 50 objects following the first 25 will be returned. 
 
-### <a name="resource-pageination"> </a> Pagination for resources
+### <a name="resource-pagination"> </a> Pagination for resources
 * `?page=<number>` 
  * set the pagesize to return a particular page of objects
  * default: 1
@@ -26,7 +26,7 @@
 Every route in the slugram api that returns an array
 
 
-### <a name="item-pageination"> Pagination for items in resources
+### <a name="item-pagination"> Pagination for items in resources
 Pagination can also be configured for objects with arrays of items. For example, each Gallery object contains an array of pictures. Configuring the item page queries will dictate the number of pictures returned in each gallery.  
 
 * `?itempage=<number>` 
